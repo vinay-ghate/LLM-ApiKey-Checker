@@ -32,6 +32,11 @@ A simple and secure Streamlit application to validate your API keys for various 
     ```bash
     uv pip install -r requirements.txt
     ```
+ 
+ 
+## Screenshot
+
+   ![](https://github.com/vinay-ghate/mediaAssets/blob/master/images/projectSnaps/LLMApiKeyChecker.png)
 
 ## Usage
 
